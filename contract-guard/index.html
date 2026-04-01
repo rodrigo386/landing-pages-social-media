@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contract Guard — Agente de Contratos com IA | IAgentics</title>
+  <meta name="description" content="Analise, valide e proteja seus contratos com inteligência artificial. Identificação de riscos, cláusulas abusivas e conformidade com a legislação brasileira." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=DM+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- ============ NAVBAR ============ -->
+  <nav class="s-nav" id="navbar">
+    <div class="s-nav__inner">
+      <a href="https://www.iagentics.com.br" class="s-nav__logo" target="_blank" rel="noopener">
+        <img src="logo.webp" alt="IAgentics" class="s-nav__logo-img" />
+        <span class="s-nav__logo-divider"></span>
+        <span class="s-nav__logo-text">Contract Guard</span>
+      </a>
+      <div class="s-nav__links">
+        <a href="#contexto">Contexto</a>
+        <a href="#recursos">Recursos</a>
+        <a href="#resultados">Resultados</a>
+        <a href="#contato" class="s-nav__cta">Fale Conosco</a>
+      </div>
+      <button class="s-nav__toggle" id="navToggle" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="s-nav__mobile" id="navMobile">
+      <a href="#contexto">Contexto</a>
+      <a href="#recursos">Recursos</a>
+      <a href="#resultados">Resultados</a>
+      <a href="#contato" class="s-nav__cta">Fale Conosco</a>
+    </div>
+  </nav>
+
+  <!-- ============ HERO ============ -->
+  <header class="s-hero" id="hero">
+    <div class="s-hero__content">
+      <div class="s-hero__product reveal">CONTRACT GUARD</div>
+
+      <h1 class="s-hero__title reveal reveal--d1">
+        Proteja seus contratos com <span class="gradient-text">Inteligência Artificial</span>
+      </h1>
+
+      <p class="s-hero__subtitle reveal reveal--d2">
+        O Contract Guard analisa, identifica riscos e valida cláusulas automaticamente — garantindo conformidade com a legislação brasileira em segundos.
+      </p>
+
+      <div class="s-hero__actions reveal reveal--d3">
+        <a href="#contato" class="btn btn--primary">
+          <span>Agendar Demo</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="#recursos" class="btn btn--ghost">
+          Saiba mais
+        </a>
+      </div>
+    </div>
+
+    <!-- Contract Analysis Visual -->
+    <div class="s-hero__visual reveal reveal--d2">
+      <div class="doc-mockup">
+        <div class="doc-frame">
+          <div class="doc-toolbar">
+            <div class="doc-toolbar__dots">
+              <span></span><span></span><span></span>
+            </div>
+            <div class="doc-toolbar__title">contrato_prestacao_servicos.pdf</div>
+            <div class="doc-toolbar__badge">
+              <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="M22 4L12 14.01l-3-3"/></svg>
+              Analisado
+            </div>
+          </div>
+          <div class="doc-body">
+            <div class="doc-line doc-line--title line-1">
+              <span class="doc-line__text">CONTRATO DE PRESTAÇÃO DE SERVIÇOS</span>
+            </div>
+            <div class="doc-line line-2">
+              <span class="doc-line__text doc-line__text--muted">Cláusula 1ª — Do Objeto</span>
+            </div>
+            <div class="doc-line line-3">
+              <span class="doc-line__text doc-line__text--body">O presente contrato tem por objeto a prestação de serviços de consultoria...</span>
+            </div>
+            <div class="doc-line line-4">
+              <span class="doc-line__text doc-line__text--muted">Cláusula 4ª — Das Penalidades</span>
+            </div>
+            <div class="doc-line doc-line--alert line-5">
+              <div class="doc-alert">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+                <span>Risco: Multa desproporcional (200%) — Art. 413, CC</span>
+              </div>
+            </div>
+            <div class="doc-line line-6">
+              <span class="doc-line__text doc-line__text--body">Em caso de descumprimento, a parte inadimplente...</span>
+            </div>
+            <div class="doc-line doc-line--success line-7">
+              <div class="doc-success">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="M22 4L12 14.01l-3-3"/></svg>
+                <span>Cláusula de foro conforme legislação vigente</span>
+              </div>
+            </div>
+            <div class="doc-line line-8">
+              <span class="doc-line__text doc-line__text--muted">Cláusula 7ª — Da Rescisão</span>
+            </div>
+            <div class="doc-scanning">
+              <div class="doc-scanning__line"></div>
+            </div>
+          </div>
+        </div>
+        <div class="doc-glow"></div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============ STATS ============ -->
+  <section class="s-stats">
+    <div class="container">
+      <div class="s-stats__inner reveal">
+        <div class="s-stats__item">
+          <span class="s-stats__number" data-target="98">0</span><span class="s-stats__symbol">%</span>
+          <div class="s-stats__label">Precisão na<br/>detecção de riscos</div>
+        </div>
+        <div class="s-stats__item">
+          <span class="s-stats__number" data-target="5000">0</span><span class="s-stats__symbol">+</span>
+          <div class="s-stats__label">Contratos<br/>analisados</div>
+        </div>
+        <div class="s-stats__item">
+          <span class="s-stats__number" data-target="24">0</span><span class="s-stats__symbol">/7</span>
+          <div class="s-stats__label">Disponível para<br/>análise contínua</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ MARQUEE ============ -->
+  <div class="s-marquee">
+    <div class="s-marquee__track">
+      <span class="s-marquee__item">Análise de Risco</span>
+      <span class="s-marquee__item s-marquee__item--dot">◆</span>
+      <span class="s-marquee__item">Cláusulas Abusivas</span>
+      <span class="s-marquee__item s-marquee__item--dot">◆</span>
+      <span class="s-marquee__item">Conformidade Legal</span>
+      <span class="s-marquee__item s-marquee__item--dot">◆</span>
+      <span class="s-marquee__item">Código Civil</span>
+      <span class="s-marquee__item s-marquee__item--dot">◆</span>
+      <span class="s-marquee__item">CDC</span>
+      <span class="s-marquee__item s-marquee__item--dot">◆</span>
+      <span class="s-marquee__item">LGPD</span>
+      <span class="s-marquee__item s-marquee__item--dot">◆</span>
+      <span class="s-marquee__item">CLT</span>
+      <span class="s-marquee__item s-marquee__item--dot">◆</span>
+      <span class="s-marquee__item">Relatório PDF</span>
+      <span class="s-marquee__item s-marquee__item--dot">◆</span>
+      <span class="s-marquee__item">Análise de Risco</span>
+      <span class="s-marquee__item s-marquee__item--dot">◆</span>
+      <span class="s-marquee__item">Cláusulas Abusivas</span>
+      <span class="s-marquee__item s-marquee__item--dot">◆</span>
+      <span class="s-marquee__item">Conformidade Legal</span>
+      <span class="s-marquee__item s-marquee__item--dot">◆</span>
+      <span class="s-marquee__item">Código Civil</span>
+      <span class="s-marquee__item s-marquee__item--dot">◆</span>
+      <span class="s-marquee__item">CDC</span>
+      <span class="s-marquee__item s-marquee__item--dot">◆</span>
+      <span class="s-marquee__item">LGPD</span>
+      <span class="s-marquee__item s-marquee__item--dot">◆</span>
+      <span class="s-marquee__item">CLT</span>
+      <span class="s-marquee__item s-marquee__item--dot">◆</span>
+      <span class="s-marquee__item">Relatório PDF</span>
+      <span class="s-marquee__item s-marquee__item--dot">◆</span>
+    </div>
+  </div>
+
+  <!-- ============ CONTEXTO ============ -->
+  <section class="s-context" id="contexto">
+    <div class="container">
+      <div class="s-context__header reveal">
+        <div class="s-context__label">O Contexto</div>
+        <h2 class="s-context__title">Por que <span class="gradient-text">Contract Guard</span>?</h2>
+      </div>
+
+      <div class="s-context__grid">
+        <div class="s-context__main reveal">
+          <h3>Por que IA na análise de contratos?</h3>
+          <p>Empresas brasileiras lidam com <strong>centenas de contratos</strong> mensalmente. Erros em cláusulas, prazos e penalidades geram prejuízos milionários. A IA analisa cada documento com precisão jurídica, identificando riscos que passariam despercebidos — em uma fração do tempo que um revisor humano levaria.</p>
+        </div>
+
+        <div class="s-context__side">
+          <div class="s-context__side-card reveal reveal--d1">
+            <h3>Riscos invisíveis</h3>
+            <p>Cláusulas abusivas, multas desproporcionais e omissões legais são responsáveis por <strong>72% das disputas contratuais</strong> no Brasil.</p>
+          </div>
+          <div class="s-context__side-card reveal reveal--d2">
+            <h3>Por que Contract Guard?</h3>
+            <p>Treinado na legislação brasileira — Código Civil, CDC, CLT e LGPD — o agente identifica problemas com <strong>fundamentação legal precisa</strong>.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROBLEMA / SOLUÇÃO ============ -->
+  <section class="s-problem">
+    <div class="s-problem__left reveal">
+      <div class="s-problem__label">O Problema</div>
+      <h2 class="s-problem__title">Sua equipe<br/>enfrenta isso?</h2>
+      <ul class="s-problem__list">
+        <li>Contratos revisados às pressas com cláusulas de risco</li>
+        <li>Tempo excessivo gasto em revisão manual de documentos</li>
+        <li>Falta de padronização na análise contratual</li>
+        <li>Multas e penalidades por não-conformidade legal</li>
+        <li>Dificuldade em acompanhar mudanças na legislação</li>
+      </ul>
+    </div>
+
+    <div class="s-problem__right reveal reveal--d1">
+      <div class="s-problem__label s-problem__label--sol">A Solução</div>
+      <h3>Contract Guard resolve tudo isso com <span class="gradient-text">uma única análise</span></h3>
+      <p>IA treinada na legislação brasileira que analisa cada cláusula, identifica riscos, sugere correções e gera relatórios completos — em segundos, não dias.</p>
+      <a href="#contato" class="btn btn--primary">
+        <span>Comece Agora</span>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+    </div>
+  </section>
+
+  <!-- ============ RECURSOS ============ -->
+  <section class="s-features" id="recursos">
+    <div class="container">
+      <div class="s-features__header reveal">
+        <div class="s-features__label">Recursos</div>
+        <h2 class="s-features__title">Recursos que <span class="gradient-text">blindam</span> seus contratos</h2>
+      </div>
+
+      <div class="s-features__row reveal">
+        <div class="s-features__num">01</div>
+        <div class="s-features__content">
+          <h3>Detecção de Cláusulas Abusivas</h3>
+          <p>Identifica automaticamente cláusulas que violam o Código Civil, CDC e legislação trabalhista, com referência ao artigo específico da lei.</p>
+        </div>
+      </div>
+
+      <div class="s-features__row s-features__row--reverse reveal reveal--d1">
+        <div class="s-features__num">02</div>
+        <div class="s-features__content">
+          <h3>Análise de Risco Inteligente</h3>
+          <p>Classificação automática de riscos em níveis (baixo, médio, alto, crítico) com explicação detalhada de cada ponto identificado.</p>
+        </div>
+      </div>
+
+      <div class="s-features__row reveal">
+        <div class="s-features__num">03</div>
+        <div class="s-features__content">
+          <h3>Conformidade com LGPD</h3>
+          <p>Verifica se os contratos atendem aos requisitos da Lei Geral de Proteção de Dados, identificando lacunas no tratamento de dados pessoais.</p>
+        </div>
+      </div>
+
+      <div class="s-features__row s-features__row--reverse reveal reveal--d1">
+        <div class="s-features__num">04</div>
+        <div class="s-features__content">
+          <h3>Relatório PDF Completo</h3>
+          <p>Gera relatórios profissionais com análise detalhada, pontos de atenção, sugestões de melhoria e score de risco geral do contrato.</p>
+        </div>
+      </div>
+
+      <div class="s-features__row reveal">
+        <div class="s-features__num">05</div>
+        <div class="s-features__content">
+          <h3>Sugestões de Correção</h3>
+          <p>Não apenas identifica problemas — sugere redações alternativas para cada cláusula de risco, fundamentadas na legislação vigente.</p>
+        </div>
+      </div>
+
+      <div class="s-features__row s-features__row--reverse reveal reveal--d1">
+        <div class="s-features__num">06</div>
+        <div class="s-features__content">
+          <h3>Múltiplos Tipos de Contrato</h3>
+          <p>Analisa contratos de prestação de serviços, locação, trabalho, sociedade, fornecimento e mais — adaptando a análise ao contexto jurídico específico.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ RESULTADOS ============ -->
+  <section class="s-results" id="resultados">
+    <div class="container">
+      <div class="s-results__header reveal">
+        <div class="s-results__label-text">Resultados Reais</div>
+        <h2 class="s-results__title">Empresas que usam Contract Guard <span class="gradient-text">reduziram riscos</span> drasticamente</h2>
+      </div>
+
+      <div class="s-results__grid">
+        <div class="s-results__hero reveal">
+          <div>
+            <span class="s-results__number" data-target="85">0</span><span class="s-results__symbol">%</span>
+          </div>
+          <p class="s-results__stat-label">Redução no tempo de revisão contratual</p>
+          <div class="s-results__bar">
+            <div class="s-results__bar-fill" data-width="85"></div>
+          </div>
+        </div>
+
+        <div class="s-results__stack">
+          <div class="s-results__card reveal reveal--d1">
+            <div>
+              <span class="s-results__number" data-target="97">0</span><span class="s-results__symbol">%</span>
+            </div>
+            <p class="s-results__stat-label">Precisão na identificação de cláusulas abusivas</p>
+            <div class="s-results__bar">
+              <div class="s-results__bar-fill" data-width="97"></div>
+            </div>
+          </div>
+
+          <div class="s-results__card reveal reveal--d2">
+            <div>
+              <span class="s-results__number" data-target="3">0</span><span class="s-results__symbol">x</span>
+            </div>
+            <p class="s-results__stat-label">Mais contratos analisados por dia</p>
+            <div class="s-results__bar">
+              <div class="s-results__bar-fill" data-width="90"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <p class="s-results__context reveal">*Resultados baseados em métricas internas de clientes que utilizam o Contract Guard.</p>
+    </div>
+  </section>
+
+  <!-- ============ TESTIMONIALS ============ -->
+  <section class="s-testimonials">
+    <div class="container">
+      <div class="s-testimonials__grid">
+        <div class="s-testimonials__item reveal">
+          <div class="s-testimonials__deco">"</div>
+          <p class="s-testimonials__quote">O Contract Guard identificou uma cláusula de multa de 200% que teria passado despercebida. Evitamos um prejuízo de R$ 340 mil em um único contrato.</p>
+          <div class="s-testimonials__author"><strong>Mariana S.</strong> — Diretora Jurídica, Empresa de Tecnologia</div>
+        </div>
+        <div class="s-testimonials__item reveal reveal--d1">
+          <div class="s-testimonials__deco">"</div>
+          <p class="s-testimonials__quote">Reduziu nosso tempo de revisão de 3 dias para 15 minutos. A qualidade da análise é impressionante — com referência aos artigos de lei.</p>
+          <div class="s-testimonials__author"><strong>Carlos R.</strong> — Gerente de Contratos, Construtora</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section class="s-faq" id="faq">
+    <div class="container">
+      <div class="s-faq__header reveal">
+        <div class="s-faq__label">Perguntas Frequentes</div>
+        <h2 class="s-faq__title">Dúvidas sobre o <span class="gradient-text">Contract Guard</span>?</h2>
+      </div>
+
+      <div class="s-faq__list">
+        <div class="s-faq__item reveal">
+          <button class="s-faq__trigger">
+            <span>Quais tipos de contrato o Contract Guard analisa?</span>
+            <span class="s-faq__icon">+</span>
+          </button>
+          <div class="s-faq__answer">
+            <p>Analisamos contratos de prestação de serviços, locação, trabalho (CLT e PJ), sociedade, fornecimento, licenciamento de software, NDA e contratos de franquia. A IA se adapta ao contexto jurídico de cada tipo.</p>
+          </div>
+        </div>
+
+        <div class="s-faq__item reveal reveal--d1">
+          <button class="s-faq__trigger">
+            <span>A análise substitui um advogado?</span>
+            <span class="s-faq__icon">+</span>
+          </button>
+          <div class="s-faq__answer">
+            <p>O Contract Guard é uma ferramenta de apoio à decisão jurídica. Ele acelera a triagem e identifica riscos, mas a decisão final deve sempre contar com o respaldo de um profissional do direito.</p>
+          </div>
+        </div>
+
+        <div class="s-faq__item reveal reveal--d2">
+          <button class="s-faq__trigger">
+            <span>Meus contratos ficam seguros?</span>
+            <span class="s-faq__icon">+</span>
+          </button>
+          <div class="s-faq__answer">
+            <p>Absolutamente. Todos os documentos são processados com criptografia de ponta a ponta. Não armazenamos o conteúdo dos contratos após a análise — em total conformidade com a LGPD.</p>
+          </div>
+        </div>
+
+        <div class="s-faq__item reveal reveal--d3">
+          <button class="s-faq__trigger">
+            <span>Em quanto tempo recebo a análise?</span>
+            <span class="s-faq__icon">+</span>
+          </button>
+          <div class="s-faq__answer">
+            <p>Contratos de até 30 páginas são analisados em menos de 2 minutos. O relatório completo em PDF é gerado automaticamente ao final da análise.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CTA BANNERS ============ -->
+  <section class="s-cta-banners">
+    <div class="container">
+      <div class="cta-stack">
+        <div class="cta-banner reveal">
+          <span>Identifique riscos antes de assinar qualquer contrato.</span>
+        </div>
+        <div class="cta-banner reveal reveal--d1">
+          <span>Análise completa com fundamentação na legislação brasileira.</span>
+        </div>
+        <div class="cta-banner cta-banner--highlight reveal reveal--d2">
+          <span>Proteja sua empresa com <strong>IAgentics Contract Guard</strong>.</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTATO ============ -->
+  <section class="s-contact" id="contato">
+    <div class="container">
+      <div class="s-contact__label reveal">Pronto para começar?</div>
+      <h2 class="s-contact__title reveal reveal--d1">
+        Proteja seus contratos<br/>com <span class="gradient-text">inteligência artificial</span>
+      </h2>
+      <p class="s-contact__subtitle reveal reveal--d2">Agende uma demonstração gratuita e veja o Contract Guard analisar um contrato real da sua empresa.</p>
+
+      <div class="s-contact__actions reveal reveal--d3">
+        <a href="https://wa.me/5511998974936?text=Ol%C3%A1%2C%20quero%20saber%20mais%20sobre%20o%20Contract%20Guard!" class="btn btn--whatsapp" target="_blank" rel="noopener">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          <span>Falar no WhatsApp</span>
+        </a>
+        <a href="mailto:rodrigo.costa@iagentics.com.br" class="btn btn--ghost">
+          Enviar E-mail
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TRUST BAR ============ -->
+  <div class="s-trust">
+    <div class="s-trust__inner">
+      <span class="s-trust__item">Criptografia End-to-End</span>
+      <span class="s-trust__sep">|</span>
+      <span class="s-trust__item">Conformidade LGPD</span>
+      <span class="s-trust__sep">|</span>
+      <span class="s-trust__item">Sem armazenamento de dados</span>
+      <span class="s-trust__sep">|</span>
+      <span class="s-trust__item">Infraestrutura segura</span>
+    </div>
+  </div>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="s-footer">
+    <div class="container">
+      <div class="s-footer__grid">
+        <div class="s-footer__col">
+          <div class="s-footer__brand">
+            <img src="logo.webp" alt="IAgentics" class="s-footer__brand-img" />
+            <span class="s-footer__brand-text">Contract Guard</span>
+          </div>
+          <p class="s-footer__tagline">Agente de IA para análise e proteção de contratos.</p>
+          <div class="s-footer__social">
+            <a href="https://www.linkedin.com/company/iagentics" target="_blank" rel="noopener" aria-label="LinkedIn">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            </a>
+            <a href="https://www.instagram.com/iagentics" target="_blank" rel="noopener" aria-label="Instagram">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="s-footer__col">
+          <h4>Produto</h4>
+          <a href="#recursos">Recursos</a>
+          <a href="#resultados">Resultados</a>
+          <a href="#faq">FAQ</a>
+        </div>
+
+        <div class="s-footer__col">
+          <h4>Contato</h4>
+          <a href="mailto:rodrigo.costa@iagentics.com.br">rodrigo.costa@iagentics.com.br</a>
+          <a href="tel:+5511998974936">(11) 99897-4936</a>
+          <a href="https://www.iagentics.com.br" target="_blank" rel="noopener">iagentics.com.br</a>
+        </div>
+      </div>
+
+      <div class="s-footer__bottom">
+        <span class="s-footer__copy">&copy; 2026 IAgentics — Soluções de IA. Todos os direitos reservados.</span>
+        <div class="s-footer__legal">
+          <span class="gradient-text" style="font-size:0.8rem;font-weight:600;">Analyze faster. Protect smarter. Guard always.</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============ STICKY CTA ============ -->
+  <div class="sticky-cta" id="stickyCta">
+    <a href="#contato" class="btn btn--primary">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4"/><path d="M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0z"/></svg>
+      <span>Analisar Contrato</span>
+    </a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

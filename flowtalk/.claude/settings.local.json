@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run:*)",
+      "Bash(cp \"/c/Users/rgoal/Downloads/simbolo_eletric-violet.png\" \"/c/Users/rgoal/Desktop/IAgentics/Landing Pages/flowtalk/public/\")",
+      "Bash(cp \"/c/Users/rgoal/Downloads/simbolo_gradient.png\" \"/c/Users/rgoal/Desktop/IAgentics/Landing Pages/flowtalk/public/\")",
+      "Bash(cp \"/c/Users/rgoal/Downloads/simbolo_purple.png\" \"/c/Users/rgoal/Desktop/IAgentics/Landing Pages/flowtalk/public/\")",
+      "Bash(cp \"/c/Users/rgoal/Downloads/simbolo_violeta.png\" \"/c/Users/rgoal/Desktop/IAgentics/Landing Pages/flowtalk/public/\")",
+      "Bash(cp app/page.tsx app/page.backup.tsx)",
+      "Bash(cp app/globals.css app/globals.backup.css)",
+      "Bash(cd:*)",
+      "Bash(where railway:*)",
+      "Bash(railway whoami:*)",
+      "Bash(railway status:*)",
+      "Bash(railway list:*)",
+      "Bash(railway init:)",
+      "Bash(railway up:*)",
+      "Bash(railway logs:*)",
+      "Bash(railway service:*)",
+      "Bash(railway domain:*)"
+    ]
+  }
+}
